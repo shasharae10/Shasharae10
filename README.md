@@ -1,11 +1,7 @@
-## Hi there 👋
+I develop custom MS Dynamics 365 Power I and Power BI solutions, streamlining CRM workflows and turning complex data into actionable insights to assist with critical decision making.
 
-<!--
-**shasharae10/Shasharae10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
+- 🔭 I’m currently working on developing a Power BI report which shows leadership year over financials.
+  
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
