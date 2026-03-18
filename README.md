@@ -1,6 +1,6 @@
 I develop custom MS Dynamics 365 Power I and Power BI solutions, streamlining CRM workflows and turning complex data into actionable insights to assist with critical decision making.
 
-- 🔭 I’m currently working on developing a Power BI report which shows leadership year over financials.
+- 🔭 I’m currently working on developing a Power BI report which shows leadership year over year financials.
   
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
